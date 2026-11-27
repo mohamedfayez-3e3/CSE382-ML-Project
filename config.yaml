@@ -1,5 +1,7 @@
 paths:
   dataset: data/H2.csv
+  outputs:
+    clustering: outputs/clustering
 seed: 442004
 split:
   test_size: 0.2
